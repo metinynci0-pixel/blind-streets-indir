@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "1.0.127",
+  "versionCode": 128,
+  "versionName": "1.0.128",
   "installer": "BlindStreets-Kurulum.exe",
   "installer_url": "https://github.com/metinynci0-pixel/blind-streets-indir/releases/download/pc-son-surum/BlindStreets-Kurulum.exe",
-  "installer_size": 840435750,
-  "installer_sha256": "2de2a2dcdd1f59e10f241b464387f88d5e651d1a0031af2dbc17048475621a1c"
+  "installer_size": 840418278,
+  "installer_sha256": "90ddf874e734c04ba3fdf322f6d5f95118e8b26ff271eaade593fa1c24e93f8e"
 }
